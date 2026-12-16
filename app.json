@@ -1,0 +1,29 @@
+
+{
+  "expo": {
+    "name": "تيليغرام عربي",
+    "slug": "telegram-arabic-ui",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.example.telegramarabicui"
+    },
+    "ios": {
+      "bundleIdentifier": "com.example.telegramarabicui"
+    },
+    "plugins": [
+      "expo-asset",
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/telegram-logo.png",
+          "resizeMode": "contain",
+          "backgroundColor": "#FFFFFF"
+        }
+      ]
+    ]
+  }
+}
