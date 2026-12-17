@@ -19,11 +19,11 @@ export const DEMO_PHONE = '59 123 4567';
 // المستخدم الحالي (صاحب الحساب) الذي يظهر في الإعدادات وكمشرف للمجموعات الجديدة.
 export const ME: Person = {
   id: 'me',
-  name: 'محمد سالم',
+  name: 'عبدالله شبات',
   initials: 'م',
   color: '#2481CC',
-  username: '@mohammad_s',
-  phone: '+970 59 123 4567',
+  username: '@abdellah_s',
+  phone: '+970 59 213 1087',
   status: 'متصل الآن',
 };
 
@@ -57,7 +57,7 @@ export const COUNTRIES: Country[] = [
 export const INITIAL_CONVERSATIONS: Conversation[] = [
   {
     id: 'group-project',
-    name: 'مجموعة المشروع',
+    name: 'مشروع رياكت نيتف',
     initials: 'م',
     color: '#2D89CB',
     kind: 'group',
@@ -65,8 +65,8 @@ export const INITIAL_CONVERSATIONS: Conversation[] = [
     time: '10:32',
     unread: 4,
     pinned: true,
-    members: ['layan', 'omar', 'sara', 'mahmoud', 'me'],
-    adminId: 'layan',
+    members: ['me', 'omar', 'sara', 'mahmoud', 'layan'],
+    adminId: 'me',
     description: 'مساحة للتنسيق ومشاركة أفكار المشروع.',
     messages: [
       { id: 'gp-1', text: 'صباح الخير، أضفت الملفات إلى المجموعة.', outgoing: false, time: '18:15', day: 'أمس', senderId: 'layan' },
@@ -110,7 +110,7 @@ export const INITIAL_CONVERSATIONS: Conversation[] = [
   },
   {
     id: 'channel-tech',
-    name: 'مساحة التقنية',
+    name: 'سبيس نون التقنية',
     initials: 'ق',
     color: '#9371CD',
     kind: 'channel',
